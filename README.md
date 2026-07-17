@@ -19,7 +19,7 @@ I'm Roman Wanner, a Full-Stack Software Engineer specializing in PHP/Laravel and
 | ---------------------- | --------------------------- | ----------------------------- | ----------------- |
 | **Freelance Full-Stack Developer** | **Helvetitec Technologies Ltda** | **Laravel 13 Development** | **06/2026 - Present** |
 | CTO | Viadigital | Technological Leadership | 04/2024 - 06/2026 |
-| Founder & Lead PHP developer | Helvetitec Technologies Ltda | Laravel 10-13 Development | 02/2018 - 04/2024 |
+| Founder & Lead developer | Helvetitec Technologies Ltda | Laravel 10-13 Development | 02/2018 - 04/2024 |
 | Sargeant | Swiss Armed Forces | SIGINT | 02/2009 - 02/2018 |
 
 ## 🎓 Education
