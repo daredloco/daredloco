@@ -3,6 +3,13 @@ I'm Roman Wanner, a Full-Stack Software Engineer specializing in PHP/Laravel and
 - 🎓 Bachelors Degree in Software Engineering (in progress).
 - 💼 Open to remote backend and full-stack software engineering opportunities.
 
+## 🚀 Highlights
+- 💼 8+ years of professional software development
+- 🏗️ Built scalable Laravel applications and REST APIs
+- 📦 Maintainer of multiple open-source Laravel packages
+- 👥 Former CTO and technical lead
+- 🇨🇭 10 years of leadership experience in the Swiss Armed Forces
+
 ## 📚 Projects
 | Repository | Description |
 | ---------- | ----------- |
@@ -44,13 +51,6 @@ I'm Roman Wanner, a Full-Stack Software Engineer specializing in PHP/Laravel and
 ![](https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=phpunit&logoColor=white)
 ![](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🚀 Highlights
-- 💼 8+ years of professional software development
-- 🏗️ Built scalable Laravel applications and REST APIs
-- 📦 Maintainer of multiple open-source Laravel packages
-- 👥 Former CTO and technical lead
-- 🇨🇭 10 years of leadership experience in the Swiss Armed Forces
 
 ## 🔗 Contact
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roman-wanner/) &nbsp;
