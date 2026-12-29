@@ -14,6 +14,7 @@ I'm Roman Wanner, a Full-Stack Software Engineer specializing in PHP/Laravel and
 | Repository | Description |
 | ---------- | ----------- |
 | **[Whatsale](https://www.whatsale.com.br)** | **Sales through WhatsApp with integration of various ERPs and payment providers.** |
+| **[Adotes](https://www.adotes.com.br)** | **Platform for NGOs to help with animal adoptions.** |
 | [FlowEngine](https://github.com/Helvetitec/flowengine) | Laravel Library that let's you generate state-driven flows where each subject moves through states based on input. |
 | [LaraMoney](https://github.com/Helvetitec/laramoney) | Laravel Library that implements the famous MoneyPHP library to easily handle monetary values. |
 | [Messaging](https://github.com/Helvetitec/messaging) | Laravel Library that implements Whatsapp Messaging over the Uazapi API. |
